@@ -1,0 +1,7 @@
+local d = MesaDeSomSoundData or {}
+MesaDeSomSoundData = d
+d[#d+1]={"sound/vehicles/hordegunship/","hordegunship.ogg",603224}
+d[#d+1]={"sound/vehicles/motorcyclevehicle/","motorcyclevehicleattackthrown.ogg",569858,"motorcyclevehiclejumpend1.ogg",569863,"motorcyclevehiclejumpend2.ogg",569857,"motorcyclevehiclejumpend3.ogg",569855,"motorcyclevehiclejumpstart1.ogg",569856,"motorcyclevehiclejumpstart2.ogg",569862,"motorcyclevehiclejumpstart3.ogg",569860,"motorcyclevehicleloadthrown.ogg",569861,"motorcyclevehiclestand.ogg",569859,"motorcyclevehiclewalkrun.ogg",569854}
+d[#d+1]={"sound/vehicles/siegevehicle/","siegevehicleattackthrown1.ogg",598817,"siegevehicleattackthrown2.ogg",598808,"siegevehicleattackthrown3.ogg",598811,"siegevehicleattackunarmed1.ogg",569864,"siegevehicleattackunarmed2.ogg",569866,"siegevehicleattackunarmed3.ogg",569865,"siegevehicledeath.ogg",598802,"siegevehicleidle.ogg",598793,"siegevehicleslow_fast.ogg",598796,"siegevehiclewounds1.ogg",598805,"siegevehiclewounds2.ogg",598814,"siegevehiclewounds3.ogg",598799}
+d[#d+1]={"spells/","spell_generic_anima_cast_3502345.ogg",3502345,"spell_generic_anima_cast_3502346.ogg",3502346,"spell_generic_anima_cast_3502347.ogg",3502347,"spell_generic_anima_cast_3502348.ogg",3502348,"spell_generic_anima_cast_3502349.ogg",3502349,"spell_generic_anima_cast_3502350.ogg",3502350,"spell_generic_anima_cast_3502351.ogg",3502351}
+d[#d+1]={"streaming/sound/cinematicvoices/","dwarfnarration.mp3",349056}

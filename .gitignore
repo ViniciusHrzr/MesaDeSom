@@ -1,0 +1,8 @@
+tools/listfile.csv
+__pycache__/
+*.pyc
+.release/
+MesaDeSom/sounds/*
+!MesaDeSom/sounds/LEIAME.md
+/*.mp3
+/*.ogg

@@ -1,0 +1,10 @@
+package-as: MesaDeSom
+
+move-folders:
+  MesaDeSom/MesaDeSom: MesaDeSom
+  MesaDeSom/MesaDeSom_Sounds: MesaDeSom_Sounds
+
+ignore:
+  - tools
+  - README.md
+  - LICENSE

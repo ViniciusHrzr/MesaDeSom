@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: Mesa de Som
+## Notes: Mesa de som compartilhada com a party.
+## Author: Vinicius
+## Version: @project-version@
+## SavedVariables: MesaDeSomDB
+## OptionalDeps: MesaDeSom_Sounds
+
+MesaDeSom.lua
+Browser.lua

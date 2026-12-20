@@ -1,0 +1,21 @@
+## Interface: 16001
+## Title: Mesa de Som - Sons
+## Notes: Índice de sons do jogo para a Mesa de Som.
+## Author: Vinicius
+## Version: @project-version@
+## Dependencies: MesaDeSom
+## LoadOnDemand: 1
+
+Data01.lua
+Data02.lua
+Data03.lua
+Data04.lua
+Data05.lua
+Data06.lua
+Data07.lua
+Data08.lua
+Data09.lua
+Data10.lua
+Data11.lua
+Data12.lua
+Data13.lua
