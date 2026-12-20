@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0" stop-color="#3a2418"/>
+      <stop offset="1" stop-color="#120c09"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6d27a"/>
+      <stop offset="0.5" stop-color="#c8902f"/>
+      <stop offset="1" stop-color="#7a4f17"/>
+    </linearGradient>
+    <linearGradient id="pad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a3427"/>
+      <stop offset="1" stop-color="#2a1c14"/>
+    </linearGradient>
+    <linearGradient id="hot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffb347"/>
+      <stop offset="1" stop-color="#e2461c"/>
+    </linearGradient>
+    <linearGradient id="warm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3cf73"/>
+      <stop offset="1" stop-color="#b9822a"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="12" y="12" width="488" height="488" rx="96" fill="url(#bg)"/>
+  <rect x="12" y="12" width="488" height="488" rx="96" fill="none" stroke="url(#gold)" stroke-width="14"/>
+  <rect x="30" y="30" width="452" height="452" rx="80" fill="none" stroke="#000" stroke-opacity="0.45" stroke-width="4"/>
+
+  <g fill="none" stroke-linecap="round" stroke="url(#gold)">
+    <path d="M 392 150 A 150 150 0 0 1 392 362" stroke-width="18" opacity="0.95"/>
+    <path d="M 428 112 A 205 205 0 0 1 428 400" stroke-width="16" opacity="0.6"/>
+  </g>
+
+  <g transform="translate(70 110)">
+    <rect x="0" y="0" width="88" height="88" rx="18" fill="url(#pad)" stroke="#120c09" stroke-width="6"/>
+    <rect x="104" y="0" width="88" height="88" rx="18" fill="url(#warm)" stroke="#120c09" stroke-width="6"/>
+    <rect x="208" y="0" width="88" height="88" rx="18" fill="url(#pad)" stroke="#120c09" stroke-width="6"/>
+    <rect x="0" y="104" width="88" height="88" rx="18" fill="url(#pad)" stroke="#120c09" stroke-width="6"/>
+    <rect x="104" y="104" width="88" height="88" rx="18" fill="url(#hot)" stroke="#120c09" stroke-width="6" filter="url(#glow)"/>
+    <rect x="208" y="104" width="88" height="88" rx="18" fill="url(#warm)" stroke="#120c09" stroke-width="6"/>
+    <rect x="0" y="208" width="88" height="88" rx="18" fill="url(#warm)" stroke="#120c09" stroke-width="6"/>
+    <rect x="104" y="208" width="88" height="88" rx="18" fill="url(#pad)" stroke="#120c09" stroke-width="6"/>
+    <rect x="208" y="208" width="88" height="88" rx="18" fill="url(#pad)" stroke="#120c09" stroke-width="6"/>
+
+    <g fill="#fff4dc" opacity="0.9">
+      <rect x="10" y="10" width="68" height="10" rx="5" opacity="0.12"/>
+      <rect x="114" y="10" width="68" height="10" rx="5" opacity="0.35"/>
+      <rect x="218" y="10" width="68" height="10" rx="5" opacity="0.12"/>
+      <rect x="10" y="114" width="68" height="10" rx="5" opacity="0.12"/>
+      <rect x="114" y="114" width="68" height="10" rx="5" opacity="0.45"/>
+      <rect x="218" y="114" width="68" height="10" rx="5" opacity="0.35"/>
+      <rect x="10" y="218" width="68" height="10" rx="5" opacity="0.35"/>
+      <rect x="114" y="218" width="68" height="10" rx="5" opacity="0.12"/>
+      <rect x="218" y="218" width="68" height="10" rx="5" opacity="0.12"/>
+    </g>
+
+    <g transform="translate(148 148)" fill="#2a120a">
+      <path d="M -26 -12 L -14 -12 L 2 -26 L 2 26 L -14 12 L -26 12 Z"/>
+      <path d="M 10 -12 A 16 16 0 0 1 10 12" fill="none" stroke="#2a120a" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 17 -21 A 28 28 0 0 1 17 21" fill="none" stroke="#2a120a" stroke-width="6" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

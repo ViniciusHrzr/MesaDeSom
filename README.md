@@ -1,3 +1,5 @@
+<p align="center"><img src="media/logo.png" width="160" alt="Mesa de Som"></p>
+
 # Mesa de Som
 
 Addon de World of Warcraft (WoW Forever, interface `16001`) que dá a cada jogador uma mesa de som com botões. Quando alguém aperta um botão, o som toca para todo mundo da party/raid que também tem o addon.
