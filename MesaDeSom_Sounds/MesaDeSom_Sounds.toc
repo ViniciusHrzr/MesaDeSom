@@ -3,6 +3,7 @@
 ## Notes: Índice de sons do jogo para a Mesa de Som.
 ## Author: Vinicius
 ## Version: @project-version@
+## X-Curse-Project-ID: 1889685
 ## Dependencies: MesaDeSom
 ## LoadOnDemand: 1
 

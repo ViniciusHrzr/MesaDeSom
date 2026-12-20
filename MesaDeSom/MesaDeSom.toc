@@ -3,6 +3,7 @@
 ## Notes: Mesa de som compartilhada com a party.
 ## Author: Vinicius
 ## Version: @project-version@
+## X-Curse-Project-ID: 1889685
 ## IconTexture: Interface\AddOns\MesaDeSom\icon
 ## SavedVariables: MesaDeSomDB
 ## OptionalDeps: MesaDeSom_Sounds

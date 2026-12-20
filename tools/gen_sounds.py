@@ -58,6 +58,7 @@ def main():
         f.write("## Notes: Índice de sons do jogo para a Mesa de Som.\n")
         f.write("## Author: Vinicius\n")
         f.write("## Version: @project-version@\n")
+        f.write("## X-Curse-Project-ID: 1889685\n")
         f.write("## Dependencies: MesaDeSom\n")
         f.write("## LoadOnDemand: 1\n\n")
         f.write("\n".join(files) + "\n")
