@@ -7,5 +7,6 @@ move-folders:
 ignore:
   - tools
   - media
+  - curseforge
   - README.md
   - LICENSE
