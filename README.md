@@ -66,8 +66,7 @@ O empacotamento usa o [BigWigsMods/packager](https://github.com/BigWigsMods/pack
 1. Crie o projeto no CurseForge e anote o Project ID.
 2. Adicione `## X-Curse-Project-ID: <id>` nos dois `.toc`.
 3. Crie um token em <https://legacy.curseforge.com/account/api-tokens> e salve como secret `CF_API_KEY` no repositório do GitHub.
-4. Todo push na `main` é empacotado e enviado ao CurseForge como **alpha** (só aparece para quem escolhe receber versões alpha).
-5. Para uma versão estável, crie uma tag (`git tag v1.0.0 && git push --tags`). A Action empacota, cria o release no GitHub e envia para o CurseForge como **release**. `@project-version@` nos `.toc` vira o nome da tag. Tags com `alpha` ou `beta` no nome saem com esse tipo.
+4. Commits comuns não são enviados. Para lançar uma versão, crie uma tag (`git tag v1.0.0 && git push --tags`). A Action empacota, cria o release no GitHub e envia para o CurseForge como **release**. `@project-version@` nos `.toc` vira o nome da tag. Tags com `alpha` ou `beta` no nome saem com esse tipo.
 
 ## Licença
 
