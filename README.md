@@ -6,7 +6,7 @@ Addon de World of Warcraft (WoW Forever, interface `16001`) que dá a cada jogad
 
 ## Uso
 
-- Clique no ícone de tambor no minimapa (ou digite `/mesa`) para abrir a mesa.
+- Clique no ícone da Mesa de Som no minimapa (ou digite `/mesa`) para abrir a mesa.
 - **Adicionar sons** abre o navegador com todos os ~240 mil sons do jogo. Busque por palavras (`peon yes`, `troll`, `murloc`), clique numa linha para ouvir, ajuste o nome e clique em **Adicionar à mesa**.
 - Na mesa: clique para tocar para a party; botão direito para renomear ou remover.
 - **Mutar a party** silencia os sons enviados pelos outros jogadores.
